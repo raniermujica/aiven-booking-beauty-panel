@@ -1,10 +1,10 @@
 import { useState } from 'react';
-import { Button } from './ui/button';
-import { Card } from './ui/card';
-import { Checkbox } from './ui/checkbox';
-import { Separator } from './ui/separator';
+import { Button } from './ui/Button';
+import { Card } from './ui/Card';
+import { Checkbox } from './ui/Checkbox';
+import { Separator } from './ui/Separator';
 import { ChevronLeft, Calendar, Clock, User, Mail, Phone } from 'lucide-react';
-import { BookingData } from '../App';
+// import { bookingData } from '../App';
 
 
 export function BookingConfirmation({ bookingData, onConfirm, onBack }) {

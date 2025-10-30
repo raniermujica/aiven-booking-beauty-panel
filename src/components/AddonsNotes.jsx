@@ -1,7 +1,7 @@
 import { useState } from 'react';
-import { Button } from './ui/button';
-import { Textarea } from './ui/textarea';
-import { Card } from './ui/card';
+import { Button } from './ui/Button';
+import { Textarea } from './ui/Textarea';
+import { Card } from './ui/Card';
 import { ChevronLeft, Plus } from 'lucide-react';
 
 export function AddonsNotes({ notes: initialNotes, onNext, onBack, onAddService }) {

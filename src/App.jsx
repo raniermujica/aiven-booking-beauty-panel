@@ -11,7 +11,7 @@ import { Success } from './components/Success';
 
 export default function App() {
   const [currentStep, setCurrentStep] = useState(1);
-  const [bookingData, setBookingData] = useState<BookingData>({
+  const [bookingData, setBookingData] = useState({
     services: [],
     date: undefined,
     timeSlot: '',

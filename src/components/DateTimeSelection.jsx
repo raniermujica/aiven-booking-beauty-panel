@@ -1,7 +1,7 @@
 import { useState } from 'react';
-import { Calendar } from './ui/calendar';
-import { Button } from './ui/button';
-import { Card } from './ui/card';
+import { Calendar } from './ui/Calendar';
+import { Button } from './ui/Button';
+import { Card } from './ui/Card';
 import { ChevronLeft } from 'lucide-react';
 
 const morningSlots = ['10:00', '10:30', '11:00', '11:30'];
@@ -14,8 +14,8 @@ export function DateTimeSelection({
   onNext,
   onBack,
 }) {
-  const [date, setDate] = useState<Date | undefined>(initialDate);
-  const [timeSlot, setTimeSlot] = useState<string>(initialTime);
+  const [date, setDate] = useState(initialDate);
+  const [timeSlot, setTimeSlot] = useState(initialTime);
 
   const handleContinue = () => {
     if (date && timeSlot) {

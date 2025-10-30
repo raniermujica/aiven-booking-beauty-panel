@@ -1,8 +1,8 @@
 import { useState } from 'react';
-import { Button } from './ui/button';
+import { Button } from './ui/Button';
 import { Input } from './ui/input';
 import { Label } from './ui/label';
-import { Card } from './ui/card';
+import { Card } from './ui/Card';
 import { ChevronLeft } from 'lucide-react';
 
 export function ClientDetails({
